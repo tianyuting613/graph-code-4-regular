@@ -1,0 +1,6 @@
+certificate accepted
+representative u = 1
+vertices = 20160
+selected_edges = 21504
+spanning_tree_edges = 20159
+odd_S1_cycle_length = 37

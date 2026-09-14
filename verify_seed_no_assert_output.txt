@@ -1,0 +1,18 @@
+matrix checks passed
+|GL(4,2)| = 20160
+u=01: connected=True, edges=21504, odd_S1_cycle=True
+u=02: connected=True, edges=21504, odd_S1_cycle=True
+u=03: connected=True, edges=21504, odd_S1_cycle=True
+u=04: connected=True, edges=21504, odd_S1_cycle=True
+u=05: connected=True, edges=21504, odd_S1_cycle=True
+u=06: connected=True, edges=21504, odd_S1_cycle=True
+u=07: connected=True, edges=21504, odd_S1_cycle=True
+u=08: connected=True, edges=21504, odd_S1_cycle=True
+u=09: connected=True, edges=21504, odd_S1_cycle=True
+u=10: connected=True, edges=21504, odd_S1_cycle=True
+u=11: connected=True, edges=21504, odd_S1_cycle=True
+u=12: connected=True, edges=21504, odd_S1_cycle=True
+u=13: connected=True, edges=21504, odd_S1_cycle=True
+u=14: connected=True, edges=21504, odd_S1_cycle=True
+u=15: connected=True, edges=21504, odd_S1_cycle=True
+verified: all 15 selected subgraphs are connected, have 21504 edges, and contain an odd S1-voltage cycle
