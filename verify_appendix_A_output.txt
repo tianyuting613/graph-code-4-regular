@@ -1,0 +1,1 @@
+Verified: 20160 vertices, 21504 edges, cycle (37, 9), P^5 = I.
