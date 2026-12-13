@@ -1,5 +1,7 @@
 # Verification files for *Optimal connectivity codes in non-bipartite regular graphs of every degree at least four*
 
+[Read the paper (PDF, 13 pages)](Optimal_connectivity_graph_codes_in_all_degrees_at_least_four.pdf)
+
 The programs below reproduce the finite computations in the paper by Bo Ning and Yuting Tian.
 They use Python 3.10 or later and only the standard library. All checks are deterministic
 and use exact arithmetic.
